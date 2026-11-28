@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a professional, personalized cover letter in seconds.">
+  <title>AI Cover Letter Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LetterCraft home">
+      <span class="brand-mark">L</span>
+      <span>LetterCraft</span>
+    </a>
+    <span class="header-note">Your next opportunity starts here</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">CAREER TOOLKIT</p>
+      <h1>Make your first impression <span>count.</span></h1>
+      <p class="intro-copy">Create a tailored, professional cover letter that helps you stand out from the crowd.</p>
+    </section>
+
+    <section class="workspace">
+      <form id="coverLetterForm" class="form-card">
+        <div class="section-heading">
+          <div>
+            <p class="step-label">STEP 01</p>
+            <h2>Tell us about the role</h2>
+          </div>
+          <span class="required-note">* Required fields</span>
+        </div>
+
+        <div class="field">
+          <label for="candidateName">Your full name <span>*</span></label>
+          <input type="text" id="candidateName" name="candidateName" placeholder="e.g. Alex Johnson" required>
+        </div>
+
+        <div class="field">
+          <label for="jobRole">Job role <span>*</span></label>
+          <input type="text" id="jobRole" name="jobRole" placeholder="e.g. Frontend Developer" required>
+        </div>
+
+        <div class="field">
+          <label for="companyName">Target company <span>*</span></label>
+          <input type="text" id="companyName" name="companyName" placeholder="e.g. Google" required>
+        </div>
+
+        <div class="field">
+          <label for="keySkills">Key skills <span>*</span></label>
+          <textarea id="keySkills" name="keySkills" rows="4" placeholder="e.g. HTML, CSS, JavaScript, React, teamwork..." required></textarea>
+          <small>Separate your skills with commas.</small>
+        </div>
+
+        <button type="submit" class="primary-button" id="generateButton">
+          <span>Generate cover letter</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <p class="privacy-note">Your details are used only to create this letter in this demo.</p>
+      </form>
+
+      <section class="result-card" aria-labelledby="resultTitle">
+        <div class="result-heading">
+          <div>
+            <p class="step-label">STEP 02</p>
+            <h2 id="resultTitle">Your cover letter</h2>
+          </div>
+          <span class="document-icon" aria-hidden="true">▤</span>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          <div class="empty-icon" aria-hidden="true">✦</div>
+          <h3>Your letter will appear here</h3>
+          <p>Fill in your details and select “Generate cover letter” to create your personalized draft.</p>
+        </div>
+
+        <div id="loadingState" class="loading-state" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <p>Creating your cover letter...</p>
+          <small>Putting your skills into words</small>
+        </div>
+
+        <div id="letterOutput" class="letter-output" aria-live="polite" hidden>
+          <div class="letter-meta">
+            <span class="draft-label">GENERATED DRAFT</span>
+            <span id="wordCount">0 words</span>
+          </div>
+          <div id="coverLetterText" class="letter-text"></div>
+          <button type="button" id="copyButton" class="copy-button">
+            <span aria-hidden="true">▢</span> Copy to clipboard
+          </button>
+          <p id="copyStatus" class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </section>
+
+    <footer>Built to help you take the next step in your career.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
