@@ -10,10 +10,10 @@ A responsive landing page built for Prodesk-IT.
 
 ## Features
 
-- Responsive user interface
+- AI integeration
 - Interactive website elements
 - Clean and user-friendly design
 
 ## Preview
 
-Live Server Link -> https://sprint-03-nu.vercel.app/
+Live Server Link -> https://sprint-04-weld.vercel.app/
